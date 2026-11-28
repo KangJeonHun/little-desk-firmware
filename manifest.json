@@ -4,6 +4,6 @@
   "version": "1.0.1",
   "size": 2970471,
   "sha256": "5346e5bcd50c359586c79bf171636e2800e2c19731bf7f546d491c2e545a44b1",
-  "url": "https://github.com/KangJeonHun/little-desk-firmware/releases/download/v1.0.1/case4-1.0.1.ldfw",
-  "signature": "MEUCIQDG+XWTrYS4GMVz34Th+gnyerhB00wpO9PhhAA7cQktpgIgXpu/jNU+l5tZ7eE6lKAuuWn7k16V0XjnRDaIjqANE2M="
+  "url": "https://raw.githubusercontent.com/KangJeonHun/little-desk-firmware/a5bd3066a16bee1357b7cf7beb77483d7925b925/case4/1.0.1/case4-1.0.1.ldfw",
+  "signature": "MEUCIQD0Gzt6mCmMScfPBouPAJhW7F0e2/8P3JXhi4MS4gg7bgIgDtaizAJLWG7LWOAt2RGGsucBGAF4ABVOO84dg8hD9CY="
 }
