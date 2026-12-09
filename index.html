@@ -3,104 +3,175 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f0">
-  <meta name="description" content="Little Desk CASE4는 Windows와 연결하는 4.3인치 터치 디스플레이입니다. Studio의 캘린더, 클립보드, 미디어와 LoL 경기 연동 기능을 살펴보세요.">
-  <title>Little Desk — 책상 위의 작은 디스플레이</title>
-  <link rel="stylesheet" href="site.css">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="description" content="Little Desk의 800×480 LCD 화면과 Windows용 Studio 사용 안내. 시계, 캘린더, YouTube, 클립보드, 롤 경기 화면을 실제 크기로 볼 수 있습니다.">
+  <meta property="og:title" content="Little Desk · LCD와 Windows Studio">
+  <meta property="og:description" content="12가지 LCD 화면과 Studio 설정을 실제 화면으로 살펴보세요.">
+  <meta property="og:image" content="https://kangjeonhun.github.io/little-desk-firmware/assets/screens/hero-clock.webp">
+  <title>Little Desk · LCD와 Windows Studio</title>
+  <link rel="stylesheet" href="site.css?v=screen-guide">
+  <script defer src="gallery.js?v=screen-guide"></script>
 </head>
 <body>
   <a class="skip" href="#main">본문으로 바로가기</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="wordmark" href="index.html" aria-label="Little Desk 홈">Little Desk<span>.</span></a>
-      <nav aria-label="주요 메뉴">
-        <a href="#features">기능</a>
-        <a href="#league">LoL 연동</a>
-        <a href="#download">다운로드</a>
-      </nav>
-    </div>
-  </header>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="wordmark" href="./" aria-label="Little Desk 홈">Little Desk<span>.</span></a>
+    <nav aria-label="주요 메뉴"><a href="#features">LCD 화면</a><a href="#studio">Studio</a><a href="#league">롤 연동</a><a href="#download">다운로드</a></nav>
+  </div></header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
+    <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="product-id">Little Desk <span aria-hidden="true">/</span> CASE4</p>
-        <h1 id="hero-title">책상 위의<br>작은 디스플레이<span>.</span></h1>
-        <p class="intro">일정과 PC 상태는 옆에 띄워 두고, 자주 쓰는 기능은 손끝에서 조작하세요. Windows용 Studio에서 나만의 터치 화면을 구성할 수 있습니다.</p>
-        <a class="action" href="#features">기능 살펴보기 <span aria-hidden="true">↓</span></a>
-        <dl class="specs">
-          <div><dt>화면 크기</dt><dd>4.3″</dd></div>
-          <div><dt>LCD 해상도</dt><dd>800 × 480</dd></div>
-          <div><dt>전용 앱</dt><dd>Windows x64</dd></div>
-        </dl>
+        <p class="model">Little Desk / CASE4</p>
+        <h1 id="hero-title">4.3인치 <br>터치 디스플레이</h1>
+        <p class="intro">시간과 일정을 띄워 두고, 음악을 바꾸거나 방금 복사한 표를 꺼내 봅니다. LCD에 쓸 화면은 Windows용 Studio에서 고릅니다.</p>
+        <div class="actions"><a class="action" href="#features">LCD 화면 보기 <span aria-hidden="true">↓</span></a><a class="text-link" href="#download">Studio 다운로드</a></div>
       </div>
-      <figure class="product-figure">
-        <img src="assets/desk-clock.webp" alt="밝은색 Little Desk 본체의 터치 화면에 오후 2시 26분 플립 시계가 표시된 모습" width="1200" height="1010" fetchpriority="high">
-        <figcaption><span>Studio 기기 미리보기</span><span>플립 시계</span></figcaption>
+      <figure class="hero-figure">
+        <a class="shot" href="assets/screens/hero-clock.webp" data-image-title="플립 시계" aria-label="플립 시계 크게 보기"><img src="assets/screens/hero-clock.webp" alt="10시 24분을 가리키는 플립 시계와 하단의 초 눈금" width="800" height="480" fetchpriority="high"></a>
+        <figcaption><span>플립 시계</span><span>LCD 원본 · 800 × 480</span></figcaption>
       </figure>
     </section>
-
-    <section class="features wrap" id="features" aria-labelledby="features-title">
-      <div class="section-intro">
-        <p class="product-id">Little Desk Studio 1.6.8</p>
-        <h2 id="features-title">PC에서 고르고,<br>LCD에서 사용하세요.</h2>
-        <p>Studio에서 페이지 디자인과 순서를 정한 뒤 기기에 저장하세요. LCD를 좌우로 밀면 다른 기능으로 이동합니다.</p>
+    <section class="wrap catalogue" id="features" aria-labelledby="features-title">
+      <header class="section-heading"><h2 id="features-title">LCD 화면</h2><p>Studio 1.6.8의 페이지 12종입니다. 이미지를 누르면 크게 볼 수 있습니다. 일정과 측정값은 예시입니다.</p></header>
+      <div class="filters" aria-label="LCD 화면 분류" role="group" hidden>
+        <button type="button" data-filter="전체" aria-pressed="true">전체 <span>12</span></button>
+        <button type="button" data-filter="일상" aria-pressed="false">일상 <span>4</span></button>
+        <button type="button" data-filter="PC 도구" aria-pressed="false">PC 도구 <span>5</span></button>
+        <button type="button" data-filter="사진·꾸미기" aria-pressed="false">사진·꾸미기 <span>3</span></button>
       </div>
-      <dl class="feature-list">
-        <div><dt>캘린더</dt><dd>Studio의 캘린더 탭에서 Google 계정을 연결하고, LCD에 표시할 캘린더와 공휴일을 선택하세요.</dd></div>
-        <div><dt>클립보드</dt><dd>최근 복사한 글, 이미지, 표를 50개까지 찾아볼 수 있습니다. LCD의 붙여넣기를 누르면 PC의 입력 위치로 보냅니다.</dd></div>
-        <div><dt>시스템 · 날씨</dt><dd>CPU와 메모리 사용량, 현재 시각, 날씨를 원하는 페이지에 띄워 두세요.</dd></div>
-        <div><dt>미디어 · 바로가기</dt><dd>YouTube 확장 프로그램으로 재생을 조작하거나 USB로 영상을 미러링하세요. 자주 쓰는 앱도 LCD에서 열 수 있습니다.</dd></div>
-      </dl>
+      <div class="cards">
+      <article class="card" data-group="일상">
+        <a class="shot" href="assets/screens/home.webp" data-image-title="AURORA 홈" aria-label="AURORA 홈 크게 보기"><img src="assets/screens/home.webp" alt="시각과 날짜 옆에 날씨, 일정, 음악, PC 수치가 모인 AURORA 대시보드" width="800" height="480" loading="lazy"></a>
+        <h3>AURORA 홈</h3>
+        <p>시계 옆에 오늘 일정, 날씨, 재생 중인 곡과 PC 사용량을 함께 띄웁니다.</p>
+      </article>
+      <article class="card" data-group="일상">
+        <a class="shot" href="assets/screens/hero-clock.webp" data-image-title="시계" aria-label="시계 크게 보기"><img src="assets/screens/hero-clock.webp" alt="10시 24분을 가리키는 플립 시계와 하단의 초 눈금" width="800" height="480" loading="lazy"></a>
+        <h3>시계</h3>
+        <p>플립 시계의 시·분 카드 아래에 오늘 날짜와 초 눈금이 표시됩니다. Studio에서 시계 디자인을 바꿀 수 있습니다.</p>
+      </article>
+      <article class="card" data-group="일상">
+        <a class="shot" href="assets/screens/calendar.webp" data-image-title="캘린더" aria-label="캘린더 크게 보기"><img src="assets/screens/calendar.webp" alt="월간 달력에서 9일을 선택해 그날의 일정을 확인하는 화면" width="800" height="480" loading="lazy"></a>
+        <h3>캘린더</h3>
+        <p>주간·월간 보기를 전환하고 날짜를 눌러 일정을 봅니다. Google 캘린더에서 선택한 대한민국 공휴일도 함께 표시합니다.</p>
+      </article>
+      <article class="card" data-group="일상">
+        <a class="shot" href="assets/screens/weather.webp" data-image-title="날씨" aria-label="날씨 크게 보기"><img src="assets/screens/weather.webp" alt="현재 날씨와 기온, 대기 상태, 일출·일몰이 표시된 화면" width="800" height="480" loading="lazy"></a>
+        <h3>날씨</h3>
+        <p>현재 기온과 대기질, 일출·일몰 시각을 확인합니다. 주간 예보에는 날짜별 최저·최고 기온과 강수 확률이 나옵니다.</p>
+        <a class="subshot" data-image-title="주간 예보" href="assets/screens/weather-week.webp"><img src="assets/screens/weather-week.webp" width="800" height="480" alt="7일 동안의 최저·최고 기온과 강수 확률" loading="lazy"><span>주간 예보 보기 ↗</span></a>
+      </article>
+      <article class="card" data-group="사진·꾸미기">
+        <a class="shot" href="assets/screens/photo.webp" data-image-title="사진" aria-label="사진 크게 보기"><img src="assets/screens/photo.webp" alt="갤러리 매트 안에 보이는 산과 호수의 예시 사진" width="800" height="480" loading="lazy"></a>
+        <h3>사진</h3>
+        <p>PC에서 고른 사진을 LCD에 저장합니다. 화면을 채우거나 사진 둘레에 여백을 두는 방식을 고를 수 있습니다.</p>
+      </article>
+      <article class="card" data-group="사진·꾸미기">
+        <a class="shot" href="assets/screens/gif.webp" data-image-title="GIF · 애니메이션" aria-label="GIF · 애니메이션 크게 보기"><img src="assets/screens/gif.webp" alt="필름 뷰어에서 재생한 민트색과 보라색 리본 애니메이션 중 한 프레임" width="800" height="480" loading="lazy"></a>
+        <h3>GIF · 애니메이션</h3>
+        <p>움직이는 GIF를 기기에 저장해 반복 재생합니다. 아래 이미지는 재생 중인 한 장면입니다.</p>
+      </article>
+      <article class="card" data-group="사진·꾸미기">
+        <a class="shot" href="assets/screens/memo.webp" data-image-title="커스텀 화면 · 메모" aria-label="커스텀 화면 · 메모 크게 보기"><img src="assets/screens/memo.webp" alt="할 일 목록과 시각, 다음 일정이 담긴 메모 보드" width="800" height="480" loading="lazy"></a>
+        <h3>커스텀 화면 · 메모</h3>
+        <p>메모 보드에 할 일을 적고 여러 줄의 문구를 편집합니다. 화면 디자인에 따라 시계나 다음 일정도 함께 보입니다.</p>
+      </article>
+      <article class="card" data-group="PC 도구">
+        <a class="shot" href="assets/screens/system.webp" data-image-title="시스템 모니터" aria-label="시스템 모니터 크게 보기"><img src="assets/screens/system.webp" alt="세 개의 사용률 게이지와 네트워크 추이 그래프" width="800" height="480" loading="lazy"></a>
+        <h3>시스템 모니터</h3>
+        <p>CPU·메모리·GPU 사용률과 네트워크 속도를 확인합니다. 온도를 보려면 Studio에서 지원 센서를 연결하세요.</p>
+      </article>
+      <article class="card" data-group="PC 도구">
+        <a class="shot" href="assets/screens/media.webp" data-image-title="미디어 · YouTube" aria-label="미디어 · YouTube 크게 보기"><img src="assets/screens/media.webp" alt="재생 중인 곡과 추천 목록, 재생·음량 조절 버튼이 있는 미디어 화면" width="800" height="480" loading="lazy"></a>
+        <h3>미디어 · YouTube</h3>
+        <p>재생을 멈추거나 이전·다음 곡으로 이동하고 음량을 조절합니다. YouTube 확장을 연결하면 USB로 영상도 볼 수 있습니다.</p>
+        <a class="subshot" data-image-title="USB 전송용 예시 프레임" href="assets/screens/mirror-sample.webp"><img src="assets/screens/mirror-sample.webp" width="800" height="480" alt="자체 제작한 카누 영상이 USB 전송용으로 변환된 한 장면" loading="lazy"><span>USB 전송용 예시 프레임 보기 ↗</span></a>
+      </article>
+      <article class="card" data-group="PC 도구">
+        <a class="shot" href="assets/screens/launcher.webp" data-image-title="앱 바로가기" aria-label="앱 바로가기 크게 보기"><img src="assets/screens/launcher.webp" alt="앱 바로가기 여덟 개를 두 줄로 배치한 화면" width="800" height="480" loading="lazy"></a>
+        <h3>앱 바로가기</h3>
+        <p>자주 쓰는 Windows 앱이나 바로가기 파일을 Studio에 등록합니다. LCD에서 버튼을 누르면 해당 앱이 PC에서 열립니다.</p>
+      </article>
+      <article class="card" data-group="PC 도구">
+        <a class="shot" href="assets/screens/recorder.webp" data-image-title="녹음기" aria-label="녹음기 크게 보기"><img src="assets/screens/recorder.webp" alt="녹음 중인 음성의 파형과 경과 시간, 녹음 조작 버튼" width="800" height="480" loading="lazy"></a>
+        <h3>녹음기</h3>
+        <p>USB로 연결하고 LCD에서 녹음을 시작합니다. 입력 파형과 녹음 시간이 보이고, 파일은 PC에 저장됩니다.</p>
+      </article>
+      <article class="card" data-group="PC 도구">
+        <a class="shot" href="assets/screens/clipboard.webp" data-image-title="클립보드" aria-label="클립보드 크게 보기"><img src="assets/screens/clipboard.webp" alt="왼쪽에 복사 기록과 시각, 오른쪽에 선택한 표가 보이는 클립보드" width="800" height="480" loading="lazy"></a>
+        <h3>클립보드</h3>
+        <p>최근 복사한 글·이미지·표를 최대 50개까지 보관합니다. 왼쪽 기록에서 선택해 크게 보거나 PC에 붙여넣을 수 있습니다.</p>
+      </article>
+      </div>
     </section>
-
-    <section class="league" id="league" aria-labelledby="league-title">
-      <div class="wrap">
-        <div class="league-layout">
-          <div class="league-copy">
-            <p class="product-id">League of Legends</p>
-            <h2 id="league-title">경기가 시작되면<br>두 팀을 한눈에.</h2>
-            <p>게임 PC에서 Studio와 LCD를 연결하면 지원 모드의 로딩을 감지해 10인 경기 화면으로 전환합니다. 왼쪽에는 우리 팀, 오른쪽에는 상대 팀 다섯 명의 챔피언을 표시합니다. 랭크와 최근 기록은 조회할 수 있는 항목만 보여 줍니다.</p>
-          </div>
-          <figure class="league-figure">
-            <img src="assets/league-roster-example.webp" alt="아군과 상대 팀 5명씩을 두 열로 보여 주는 LCD. 이름과 경기 기록은 가상이며, 상대 서포터는 비공개로 표시되어 있습니다." width="800" height="480" loading="lazy">
-            <figcaption><span><strong>10인 경기 화면</strong> · 가상 참가자와 기록</span><a href="assets/league-roster-example.webp" aria-label="10인 경기 화면 원본 보기">원본 보기</a></figcaption>
-          </figure>
-        </div>
-        <div class="league-layout league-secondary">
-          <div class="league-copy">
-            <h3>LCD에서 아이템 조합 확인</h3>
-            <p>소환사의 협곡에서는 화면을 위로 밀어 내 챔피언과 포지션에서 관측된 아이템 조합을 볼 수 있습니다. 조합별 표본이 30경기 미만이면 관측된 경기 수와 승수를 표시합니다.</p>
-            <h3>Studio에서 전적과 빌드 조회</h3>
-            <p>게임이 설치되지 않은 PC에서도 <strong>롤 전적</strong>을 열어 챔피언·포지션별 빌드를 조회할 수 있습니다.</p>
-            <p class="availability"><strong>공개 Riot ID 전적 조회</strong><br>현재는 Studio에 Riot ID를 입력한 뒤 OP.GG 링크를 선택해 전적을 볼 수 있습니다. Riot 운영 키가 발급되면 Studio 안에서도 조회할 수 있습니다.</p>
-          </div>
-          <figure class="league-figure">
-            <img src="assets/league-example.webp" alt="아리 미드의 관측된 아이템 조합을 경기 수와 함께 표시한 LCD 예시" width="800" height="480" loading="lazy">
-            <figcaption><span><strong>아이템 조합 화면</strong> · 가상 표본 7경기</span><a href="assets/league-example.webp" aria-label="아이템 조합 화면 원본 보기">원본 보기</a></figcaption>
-          </figure>
-        </div>
-        <p class="riot-notice" lang="en">Little Desk isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    <section class="studio-band" id="studio" aria-labelledby="studio-title"><div class="wrap studio-layout">
+      <header class="studio-intro"><h2 id="studio-title">Windows Studio</h2><p>PC에서 편집하고 LCD에 저장합니다. 아래 항목을 열면 해당 메뉴의 실행 화면과 사용 방법이 나옵니다.</p></header>
+      <div class="studio-list">
+      <details class="studio-item" open>
+        <summary>페이지 편집</summary>
+        <div class="studio-detail"><p>페이지를 추가·복제하거나 드래그해 순서를 바꿉니다. 프로젝트 설정은 JSON 파일로 저장하고 다시 열 수 있습니다. 함께 쓴 사진·GIF 원본도 보관하세요.</p><a class="shot" href="assets/screens/studio-pages.webp" data-image-title="페이지 편집" aria-label="페이지 편집 크게 보기"><img src="assets/screens/studio-pages.webp" alt="화면 종류별 썸네일이 있는 Studio의 페이지 추가 창" width="560" height="360" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>문구 · 위젯 편집</summary>
+        <div class="studio-detail"><p>커스텀 화면의 ‘텍스트 및 위젯’에서 문구를 추가·수정하고 목록 순서를 바꿉니다.</p><a class="shot" href="assets/screens/studio-widgets.webp" data-image-title="문구 · 위젯 편집" aria-label="문구 · 위젯 편집 크게 보기"><img src="assets/screens/studio-widgets.webp" alt="문구와 위젯을 정리하는 편집 창" width="520" height="360" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>LCD 표시 설정</summary>
+        <div class="studio-detail"><p>밝기와 화면 모드, 전원을 켰을 때 열 페이지를 정합니다. 자동으로 페이지를 넘기는 간격도 여기서 바꿉니다.</p><a class="shot" href="assets/screens/studio-display.webp" data-image-title="LCD 표시 설정" aria-label="LCD 표시 설정 크게 보기"><img src="assets/screens/studio-display.webp" alt="밝기 슬라이더와 시작 페이지, 자동 넘김을 고르는 기기 탭" width="344" height="784" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>USB · Wi-Fi 연결</summary>
+        <div class="studio-detail"><p>처음 Wi-Fi를 설정할 때는 LCD를 USB로 연결합니다. 주변 2.4GHz 네트워크를 찾아 접속 정보를 기기에 저장하세요.</p><a class="shot" href="assets/screens/studio-wifi.webp" data-image-title="USB · Wi-Fi 연결" aria-label="USB · Wi-Fi 연결 크게 보기"><img src="assets/screens/studio-wifi.webp" alt="네트워크 검색과 기기에 Wi-Fi 저장 버튼이 있는 설정" width="866" height="644" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>LCD에 저장</summary>
+        <div class="studio-detail"><p>편집한 프로젝트를 연결된 LCD로 보냅니다. 창에서 페이지 준비, USB·Wi-Fi 전송, 기기 기록 상태를 확인할 수 있습니다.</p><a class="shot" href="assets/screens/studio-save.webp" data-image-title="LCD에 저장" aria-label="LCD에 저장 크게 보기"><img src="assets/screens/studio-save.webp" alt="LCD에 저장 창의 전송 단계와 진행 표시줄" width="340" height="264" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>Google 캘린더</summary>
+        <div class="studio-detail"><p>Google 계정을 연결한 뒤 LCD에서 볼 캘린더를 체크합니다. 편집 권한이 있는 캘린더에는 Studio에서 일정을 추가·수정·삭제할 수 있습니다.</p><a class="shot" href="assets/screens/studio-calendar.webp" data-image-title="Google 캘린더" aria-label="Google 캘린더 크게 보기"><img src="assets/screens/studio-calendar.webp" alt="개인 일정과 대한민국의 휴일을 선택한 Google 캘린더 설정 예시" width="866" height="644" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>브라우저 · 온도 센서</summary>
+        <div class="studio-detail"><p>YouTube 연결 폴더를 열어 Chrome이나 Edge에 확장 프로그램을 불러옵니다. CPU 온도 센서도 이 메뉴에서 켭니다.</p><a class="shot" href="assets/screens/studio-connectors.webp" data-image-title="브라우저 · 온도 센서" aria-label="브라우저 · 온도 센서 크게 보기"><img src="assets/screens/studio-connectors.webp" alt="YouTube 연결 폴더와 CPU 온도 센서 활성화 버튼" width="866" height="644" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>녹음 파일 · 받아쓰기</summary>
+        <div class="studio-detail"><p>녹음 파일을 저장할 폴더와 형식을 고릅니다. 받아쓰기는 PC에서 처리하며 변환한 텍스트를 파일로 저장합니다.</p><a class="shot" href="assets/screens/studio-recording.webp" data-image-title="녹음 파일 · 받아쓰기" aria-label="녹음 파일 · 받아쓰기 크게 보기"><img src="assets/screens/studio-recording.webp" alt="녹음 저장 폴더와 파일 형식, 텍스트 변환 상태" width="866" height="644" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>롤 경기 자동 표시</summary>
+        <div class="studio-detail"><p>게임 연동을 켜 두면 지원 모드의 경기 로딩 때 LCD가 경기 화면으로 전환됩니다. 여기서 예시 화면도 띄울 수 있습니다.</p><a class="shot" href="assets/screens/studio-lol.webp" data-image-title="롤 경기 자동 표시" aria-label="롤 경기 자동 표시 크게 보기"><img src="assets/screens/studio-lol.webp" alt="경기 로딩 시 자동 표시를 켜는 Studio의 게임 연동 설정" width="866" height="644" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>Windows 자동 실행</summary>
+        <div class="studio-detail"><p>Windows에 로그인할 때 Studio를 백그라운드에서 시작할 수 있습니다. 작업 표시줄의 트레이 메뉴에서 Studio 창을 다시 엽니다.</p><a class="shot" href="assets/screens/studio-app.webp" data-image-title="Windows 자동 실행" aria-label="Windows 자동 실행 크게 보기"><img src="assets/screens/studio-app.webp" alt="Windows 로그인 시 백그라운드에서 실행 옵션" width="866" height="644" loading="lazy"></a></div>
+      </details>
+      <details class="studio-item">
+        <summary>Studio · 펌웨어 업데이트</summary>
+        <div class="studio-detail"><p>PC의 Studio와 연결한 LCD의 펌웨어 버전을 각각 확인합니다. USB 연결 시 새 펌웨어를 자동으로 설치할지도 고를 수 있습니다.</p><a class="shot" href="assets/screens/studio-updates.webp" data-image-title="Studio · 펌웨어 업데이트" aria-label="Studio · 펌웨어 업데이트 크게 보기"><img src="assets/screens/studio-updates.webp" alt="Studio 소프트웨어와 LCD 펌웨어를 각각 확인하는 업데이트 창" width="866" height="644" loading="lazy"></a></div>
+      </details>
       </div>
-    </section>
-
-    <section class="download wrap" id="download" aria-labelledby="download-title">
-      <div>
-        <p class="product-id">Windows x64</p>
-        <h2 id="download-title">Studio 다운로드</h2>
-        <p>GitHub에 공개된 최신 업데이트는 <strong>1.2.0</strong>입니다. 이 페이지에서 소개한 개발 버전 <strong>1.6.8</strong>의 공개 배포는 준비 중입니다.</p>
+    </div></section>
+    <section class="league" id="league" aria-labelledby="league-title"><div class="wrap">
+      <header class="section-heading"><h2 id="league-title">리그 오브 레전드</h2><p>게임 PC에서 Studio와 LCD를 연결해 두면 일반·랭크·칼바람 경기의 로딩을 감지해 화면을 전환합니다. 경기 화면을 따로 추가할 필요는 없습니다.</p></header>
+      <div class="league-cards">
+        <article><a class="shot" href="assets/league-roster-example.webp" data-image-title="10인 경기 화면" aria-label="10인 경기 화면 크게 보기"><img src="assets/league-roster-example.webp" alt="가상 참가자로 구성된 아군과 상대 팀 다섯 명씩의 LCD 로스터" width="800" height="480" loading="lazy"></a>
+          <h3>10인 경기 화면</h3><p>왼쪽에는 아군, 오른쪽에는 상대 팀이 나옵니다. 게임이 공개한 정보만 표시하며, 확인할 수 없는 항목은 비워 둡니다. 화면 속 참가자와 전적은 예시입니다.</p></article>
+        <article><a class="shot" href="assets/league-example.webp" data-image-title="아이템 조합" aria-label="아이템 조합 크게 보기"><img src="assets/league-example.webp" alt="아리 미드의 아이템 조합과 관측된 경기 수가 있는 LCD 예시" width="800" height="480" loading="lazy"></a>
+          <h3>아이템 조합</h3><p>소환사의 협곡에서는 화면을 위로 밀어 내 챔피언과 포지션의 아이템 조합을 봅니다. 30경기 미만인 조합에는 관측 경기 수와 승수를 표시합니다.</p></article>
+        <article><a class="shot" href="assets/screens/studio-search.webp" data-image-title="Studio 전적 검색" aria-label="Studio 전적 검색 크게 보기"><img src="assets/screens/studio-search.webp" alt="예시 Riot ID를 입력한 후 표시되는 심사 안내와 OP.GG 전적 보기 버튼" width="710" height="400" loading="lazy"></a>
+          <h3>Studio 전적 검색</h3><p>롤이 설치되지 않은 PC에서도 챔피언 빌드를 볼 수 있습니다. 일반 사용자의 Studio 내 전적 조회는 Riot 심사 중이며, 현재는 OP.GG 링크로 전적을 확인할 수 있습니다.</p></article>
       </div>
-      <div class="download-links">
-        <a class="action" href="https://github.com/KangJeonHun/little-desk-firmware/releases/download/studio-v1.2.0/Little-Desk-Studio-1.2.0-windows-x64.zip">1.2.0 업데이트 받기 <span aria-hidden="true">↓</span></a>
-        <small>Windows x64 · ZIP · 173 MB</small>
-        <a class="text-link" href="https://github.com/KangJeonHun/little-desk-firmware/releases">GitHub 릴리스 내역 <span aria-hidden="true">↗</span></a>
-      </div>
+      <p class="riot-notice" lang="en">Little Desk isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </div></section>
+    <section class="wrap download" id="download" aria-labelledby="download-title"><div>
+      <h2 id="download-title">Studio 다운로드</h2><p>현재 공개 업데이트는 <strong>1.2.0</strong>입니다. 위 화면은 공개 배포를 준비 중인 개발 버전 <strong>1.6.8</strong>을 기준으로 합니다.</p></div>
+      <div class="download-links"><a class="action" href="https://github.com/KangJeonHun/little-desk-firmware/releases/download/studio-v1.2.0/Little-Desk-Studio-1.2.0-windows-x64.zip">1.2.0 업데이트 받기 <span aria-hidden="true">↓</span></a>
+        <small>Windows x64 · ZIP · 173 MB</small><a class="text-link" href="https://github.com/KangJeonHun/little-desk-firmware/releases">릴리스 내역 ↗</a></div>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <a class="wordmark" href="index.html" aria-label="Little Desk 홈">Little Desk<span>.</span></a>
-      <nav aria-label="정책"><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a></nav>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="wordmark" href="./" aria-label="Little Desk 홈">Little Desk<span>.</span></a><nav aria-label="정책"><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a></nav></div></footer>
+  <dialog class="viewer" aria-labelledby="viewer-title"><div class="viewer-bar"><h2 id="viewer-title">화면 크게 보기</h2><a class="viewer-original">원본 열기</a><form method="dialog"><button aria-label="확대 화면 닫기" autofocus>닫기 <span aria-hidden="true">×</span></button></form></div><img class="viewer-image" alt=""></dialog>
 </body>
 </html>
