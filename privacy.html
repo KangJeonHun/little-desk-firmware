@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Little Desk 기능별 데이터 전송과 보관 범위, 선택적 연동을 끄거나 기록을 삭제하는 방법입니다.">
+  <title>개인정보처리방침 · Little Desk</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 바로가기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Little Desk 홈">Little Desk<span>.</span></a>
+      <nav aria-label="주요 메뉴">
+        <a href="index.html#features">제품 기능</a>
+        <a href="index.html#league">롤 연동</a>
+        <a href="index.html#download">다운로드</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="legal wrap">
+    <h1>개인정보처리방침</h1>
+    <p>Studio와 LCD가 어떤 정보를 어디에서 처리하는지 안내합니다. 연결한 Google 계정, 조회한 Riot ID와 PC에서 복사한 자료는 기능마다 전송 대상과 관리 방법이 다릅니다.</p>
+    <p>시행일 <time datetime="2026-12-09">2026년 12월 9일</time> · 개인정보처리자 DONGKEY KANG</p>
+
+    <section aria-labelledby="local">
+      <h2 id="local">PC와 LCD에서 처리하는 정보</h2>
+      <ul>
+        <li><strong>클립보드.</strong> 기록 기능을 켜면 복사한 텍스트·이미지·표의 지원 형식과 복사 시각을 PC의 로컬 데이터베이스에 저장합니다. 최근 50개까지 보관하며 용량 한도에 도달하면 오래된 항목부터 지웁니다. 선택한 항목은 Studio와 연결된 LCD에서 미리 볼 수 있고, 붙여넣기를 누르면 PC의 활성 앱에 입력됩니다.</li>
+        <li><strong>프로젝트와 장치.</strong> 페이지 설정, 사진·GIF·메모와 바로가기 대상은 PC 프로젝트와 사용자가 저장한 기기에 남습니다. Studio는 연결할 LCD의 기기 식별 정보·주소·연결 상태를 처리합니다. 기기에 Wi-Fi를 설정하면 기기가 네트워크 이름과 접속 정보를 저장합니다.</li>
+        <li><strong>PC 상태와 미디어.</strong> CPU·GPU·메모리 사용량, 실행 중인 프로세스 정보, 현재 재생 중인 곡·영상 정보는 대시보드와 연결한 LCD에 표시하는 데 사용합니다. 로컬 진단 파일에는 기기 연결·작동 상태가 기록될 수 있습니다.</li>
+        <li><strong>녹음과 받아쓰기.</strong> 녹음을 시작하면 기기에서 들어온 음성을 PC의 녹음 저장 폴더에 기록합니다. 받아쓰기는 PC에서 실행됩니다. 음성 인식 모델이 필요하면 PC가 Hugging Face에서 모델 파일을 내려받습니다. 이 다운로드에는 녹음 내용을 첨부하지 않습니다.</li>
+        <li><strong>YouTube 확장.</strong> 연결된 확장은 지원되는 YouTube 탭의 제목·채널·영상 ID·URL·재생 위치와 제어 상태를 같은 PC의 Studio에 전달합니다. USB 영상 보기를 사용하면 영상 요소의 축소 프레임을 LCD로 보냅니다. 선택적 탭 캡처는 브라우저 안에서 음성 없이 처리합니다. 재생 상태와 프레임은 메모리에서 교체되며, 썸네일은 PC가 YouTube 이미지 서버에서 요청할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="calendar">
+      <h2 id="calendar">Google 캘린더</h2>
+      <p>사용자가 계정을 연결하면 Studio가 Google에 캘린더 목록 읽기와 일정 읽기·편집 권한을 요청합니다. 목록의 이름과 식별자, 접근 권한, 시간대는 표시할 캘린더를 고르는 데 사용합니다. 선택된 캘린더에서 일정 제목·식별자·시작 및 종료 시각·반복 및 수정 상태를 읽어 Studio와 연결된 LCD에 표시합니다. 쓰기 권한이 있는 캘린더에서 사용자가 추가·수정·삭제한 일정은 Google로 전송됩니다.</p>
+      <p>재연결용 인증 정보는 PC에서 현재 Windows 사용자의 DPAPI로 보호합니다. 표시 대상으로 선택한 캘린더의 식별자는 PC의 설정 파일에 저장합니다. 동기화는 PC와 Google API 사이에서 이루어집니다. 일정 내용이나 인증 정보를 게임 전적 서버로 전송하지 않습니다. <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a></p>
+    </section>
+
+    <section aria-labelledby="games">
+      <h2 id="games">리그 오브 레전드</h2>
+      <p><strong>전적 검색.</strong> 검색 버튼을 누르면 입력한 Riot ID의 게임 이름·태그와 선택한 지역을 Little Desk의 Supabase 서버로 보냅니다. 서버는 Riot API가 제공하는 공개 계정의 랭크와 최근 지원 경기의 승패·챔피언·킬·데스·어시스트를 조회합니다. 일반 사용자 검색은 운영 키가 준비된 환경에서 제공됩니다. OP.GG에서 보기 버튼을 누르면 브라우저가 검색 대상이나 챔피언이 포함된 OP.GG 주소를 엽니다.</p>
+      <p><strong>경기 중 표시.</strong> PC는 실행 중인 게임 클라이언트에서 경기 시작·종료 상태, 표시 가능한 참가자 이름·팀·챔피언과 본인 랭크·최근 기록·숙련도·보유 아이템을 읽습니다. 일반 설치에서 서버로 보내는 자동 빌드 요청은 지역, 챔피언, 포지션입니다. 아이콘·아이템 설명은 Riot Data Dragon에서 받아 PC에 캐시할 수 있습니다.</p>
+      <p><strong>별도 승인된 시험 설치.</strong> 소유자를 확인한 설치에서는 서버에 설치 인증 정보, 본인 계정 식별자, 지역, 경기·큐 식별자와 숨김 대상 챔피언을 보내 경기 참여를 확인할 수 있습니다. 서버는 연결된 계정의 식별자를 암호화하거나 해시 형태로, 설치 비밀은 검증용 해시로 저장합니다. 연결 해제와 서버 설치 레코드 삭제는 운영자에게 요청할 수 있습니다.</p>
+      <p><strong>보관과 만료.</strong> 전적 검색 응답의 캐시 유효기간은 정상 결과 5분, 부분 결과 30초, 계정을 찾지 못한 결과 90초입니다. 승인 설치용 경기 참가자 캐시는 2시간, 개인 요약은 6시간, 가명 키로 구분한 경기 요약은 최대 14일 동안 재사용합니다. 유효기간이 지나면 조회에서 제외되며 DB 행은 서버 정리 작업에서 삭제합니다. 만료 시각과 실제 삭제 시각은 다를 수 있습니다.</p>
+      <p>Supabase는 운영자를 대신해 게임 연동의 요청과 저장 데이터를 처리합니다. 공급자 계약에 따르면 주 데이터베이스와 그 백업은 프로젝트에 지정한 리전에 저장되며 보안·운영 로그 등은 다른 지역에서 처리될 수 있습니다. <a href="https://supabase.com/legal/customer-resources/data-processing-addendum">Supabase 데이터 처리 부속계약</a></p>
+      <p>빌드 수집 시 서버는 Riot에서 받은 상위 랭크 계정 식별자 목록을 다음 수집에 쓰기 위해 최대 24시간 캐시하고 경기 기록에서 챔피언·포지션별 아이템 조합과 승패를 집계합니다. 공개 빌드에는 표본 수와 조합 통계가 포함됩니다. 호출 제한에는 공통 요청 횟수 또는 서버가 신뢰하도록 구성한 접속 주소의 해시를 사용합니다.</p>
+    </section>
+
+    <section aria-labelledby="network">
+      <h2 id="network">날씨, 업데이트와 홈페이지 접속</h2>
+      <p>날씨·대기질을 표시할 때는 지역의 좌표를 Open-Meteo에 보냅니다. 도시를 검색하면 검색한 지명이 전달됩니다. 현재 위치를 사용하는 경우 Windows 위치 서비스나, 위치를 확인하기 어려울 때 접속 IP로 지역을 추정하는 IPwho.is가 사용될 수 있습니다. 업데이트를 확인하거나 설치 파일을 받으면 공개 배포 서버에 네트워크 요청이 발생합니다.</p>
+      <p>홈페이지는 GitHub Pages에서 제공합니다. GitHub는 보안을 위해 방문자의 IP 주소를 기록한다고 안내합니다. 링크를 통해 외부 서비스를 방문하면 해당 서비스가 그 접속을 처리합니다. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages의 접속 정보 안내</a> · <a href="https://supabase.com/privacy">Supabase 개인정보처리방침</a></p>
+    </section>
+
+    <section aria-labelledby="choices">
+      <h2 id="choices">내 정보 관리</h2>
+      <ul>
+        <li><strong>클립보드.</strong> Studio의 ‘클립보드 기록 열기…’에서 ‘기록 지우기…’를 누르면 Little Desk에 저장된 기록을 모두 지울 수 있습니다. 이후 복사한 내용을 저장하지 않으려면 ‘PC 클립보드 기록’을 끄세요.</li>
+        <li><strong>캘린더.</strong> Studio의 캘린더 탭에서 ‘연결 해제’를 누르면 이 PC의 갱신 토큰이 제거되고 동기화가 중단됩니다. LCD가 연결된 상태에서 반영을 확인해 주세요. Google의 원본 일정은 사용자가 해당 일정을 직접 삭제할 때까지 유지됩니다. Google 계정에서 앱의 권한도 철회할 수 있습니다. <a href="https://myaccount.google.com/connections">Google 계정의 연결 관리</a></li>
+        <li><strong>녹음·프로젝트·기기.</strong> 저장한 녹음, 받아쓰기 결과, 내보낸 프로젝트는 각각의 PC 저장 폴더에서 삭제할 수 있습니다. 해당 자료를 LCD에도 저장했다면 Studio에서 해당 페이지나 콘텐츠를 제거하고 기기에 다시 저장하세요.</li>
+        <li><strong>외부 연동.</strong> Chrome의 확장 프로그램 관리에서 YouTube 확장을 끄거나 제거할 수 있습니다. 게임 자동 표시를 끄면 그 기능의 모니터링이 중단됩니다. Studio 창을 닫은 뒤 트레이에서 계속 실행 중이라면 ‘Little Desk 종료’로 PC 연결을 종료할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">개인정보 문의와 권리 행사</h2>
+      <p>본인이나 법정대리인은 개인정보처리자 DONGKEY KANG에게 처리 정보의 열람·정정·삭제·처리 정지를 요청할 수 있습니다. 관련 기능과 요청 내용을 이메일로 보내 주세요. 비밀번호나 인증 토큰은 필요하지 않습니다.</p>
+      <p>개인정보 문의 <a href="mailto:rkdwjsgns2@gmail.com">rkdwjsgns2@gmail.com</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="index.html" aria-label="Little Desk 홈">Little Desk<span>.</span></a>
+      <nav aria-label="정책">
+        <a href="privacy.html" aria-current="page">개인정보처리방침</a>
+        <a href="terms.html">이용약관</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
