@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "little-desk-studio-windows-x64",
+  "version": "1.6.15",
+  "url": "https://github.com/KangJeonHun/little-desk-firmware/releases/download/studio-v1.6.15/Little-Desk-Studio-1.6.15-windows-x64.zip",
+  "size": 201723840,
+  "sha256": "e4e108162e2f566d9dc73d6e27343b69faca54d66c925b8baa9525ed8cc21945",
+  "signature": "MEQCIAF4YZ5dy9zQgdjV+wXebWn2LyL4dP9NyM9reAqWB04GAiB63XOfFASIjDjGQ14UetF8z12H9NLhOpUXP5WpmL8nCQ=="
+}
