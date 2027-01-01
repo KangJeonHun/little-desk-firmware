@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "little-desk-studio-windows-x64",
-  "version": "2.0.10",
-  "url": "https://github.com/KangJeonHun/little-desk-firmware/releases/download/studio-v2.0.10/Little-Desk-Studio-2.0.10-windows-x64.zip",
-  "size": 339349420,
-  "sha256": "b8b57fbdd6a30821560e189040e09e66cc969fe4f7c7c137a0b13e69f93b78ec",
-  "signature": "MEUCIQDAhniBjWujG3ghF6YWEQoma2TXlFDNQsbcum6gQsBwBAIgWkgtky07xi2u7gaNgRpzyVc0TiHyKBvAIGR9ZVwxxaQ="
+  "version": "2.0.11",
+  "url": "https://github.com/KangJeonHun/little-desk-firmware/releases/download/studio-v2.0.11/Little-Desk-Studio-2.0.11-windows-x64.zip",
+  "size": 339418240,
+  "sha256": "b3c5015afa0544a6941cecddce62f414d88aa37aad1f8ab06f9e32979b6d6e6d",
+  "signature": "MEUCIQDfuE4oK/HWSVrLcWuHO4X60wn2VVRprVLBIG+VMJLZlAIgVNtqnJqreFwIq50RQn9TX2YJrr422uXv37Y4uiSJuwc="
 }
