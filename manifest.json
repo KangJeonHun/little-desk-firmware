@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "board": "JC4880P443C_I_W",
-  "version": "1.6.28",
-  "size": 3066887,
-  "sha256": "568d9f9c93b51e0577874f306495817273a3d0454176df8cf1d281e73c171e12",
-  "url": "https://raw.githubusercontent.com/KangJeonHun/little-desk-firmware/87044fb463ab22bcc2c4463ea2f2998a3e6f5945/case4/1.6.28/case4-1.6.28.ldfw",
-  "signature": "MEYCIQDUO2gCmlF1hlCTa1V7CZ6H8FwPBUHRDDsOoNcaOVzJigIhANuq+h7Q2JPAyctZYY284+jiKXbV0j5ke1YmFDmXaU3f"
+  "version": "2.0.10",
+  "size": 3136071,
+  "sha256": "1958c909bf19fa3a12ee8061fe096d65ff88d2ebc720e8decdb669c19d50ab51",
+  "url": "https://raw.githubusercontent.com/KangJeonHun/little-desk-firmware/fd02c4d07bc9579e0dcf65d63394f4c0fbe3f14d/case4/2.0.10/case4-2.0.10.ldfw",
+  "signature": "MEUCIQCFkZV5An7CUZWhJuynZJBj2QkPGIXjLi/TTuMrbCPAYwIgPjx1NyESKobcfjLtPjrone3LRgbMZcl/jXpmKWgZ/Uc="
 }
